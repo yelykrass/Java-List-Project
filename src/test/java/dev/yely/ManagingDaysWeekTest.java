@@ -1,0 +1,36 @@
+package dev.yely;
+
+import static org.hamcrest.MatcherAssert.assertThat;
+import static org.hamcrest.Matchers.equalTo;
+import static org.hamcrest.Matchers.is;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+
+public class ManagingDaysWeekTest {
+
+    private ManagingDaysWeek managingDaysWeek;
+
+    @BeforeEach
+    void setUp() {
+        managingDaysWeek = new ManagingDaysWeek();
+        managingDaysWeek.generateList();
+    }
+
+    @Test
+    void testgenerateList() {
+        List<String> expected = new ArrayList<>(
+                Arrays.asList(
+                        "Monday", "Tuesday", "Wednesday",
+                        "Thursday", "Friday", "Saturday", "Sunday"));
+
+        managingDaysWeek.generateList();
+        assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
+
+    }
+
+}

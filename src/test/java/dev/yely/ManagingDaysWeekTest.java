@@ -87,4 +87,15 @@ public class ManagingDaysWeekTest {
         assertThat(result, is(equalTo(expected)));
     }
 
+    @Test
+    void testReturnSortDaysWeekList() {
+        List<String> expected = new ArrayList<>(
+                Arrays.asList("Friday", "Monday", "Saturday",
+                        "Sunday", "Thursday", "Tuesday", "Wednesday"));
+
+        managingDaysWeek.returnSortDaysWeekList();
+
+        assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
+    }
+
 }

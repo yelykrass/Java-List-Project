@@ -2,6 +2,7 @@ package dev.yely;
 
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Comparator;
 import java.util.List;
 
 public class ManagingDaysWeek {
@@ -32,6 +33,10 @@ public class ManagingDaysWeek {
 
     public boolean returnTheDayIncludeInDaysList(String day) {
         return daysWeekList.contains(day);
+    }
+
+    public void returnSortDaysWeekList() {
+        daysWeekList.sort(Comparator.naturalOrder());
     }
 }
 

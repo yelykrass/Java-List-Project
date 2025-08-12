@@ -29,6 +29,10 @@ public class ManagingDaysWeek {
     public String returnTheDayByDaysWeekListByIndex(int index) {
         return daysWeekList.get(index);
     }
+
+    public boolean returnTheDayIncludeInDaysList(String day) {
+        return daysWeekList.contains(day);
+    }
 }
 
 /*
@@ -36,12 +40,13 @@ public class ManagingDaysWeek {
  * 
  * 1. Клас повинен мати такі методи:
  * 
- * Метод для створення списку днів тижня.
- * Метод, який повертає дні тижня.
- * Метод, який повертає довжину списку.
- * Метод для видалення дня тижня.
- * Метод, який повертає запитуваний день тижня
+ * Метод для створення списку днів тижня. generateList
+ * Метод, який повертає дні тижня. returnDaysWeekList
+ * Метод, який повертає довжину списку. returnDaysWeekLength
+ * Метод для видалення дня тижня. removeOneDayFromDaysWeekList
+ * Метод, який повертає запитуваний день тижня returnTheDayByDaysWeekListByIndex
  * Метод, який повертає, чи існує запитуваний день у списку
+ * returnTheDayIncludeInDaysList
  * Метод для сортування списку днів за алфавітом
  * Метод для очищення списку
  * Вимоги:

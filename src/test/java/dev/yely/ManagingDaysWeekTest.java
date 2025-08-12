@@ -75,4 +75,16 @@ public class ManagingDaysWeekTest {
 
         assertThat(result, is(equalTo(expected)));
     }
+
+    @Test
+    void testIsTheDayIncludeInDaysList() {
+        String dayForCheck = "Friday";
+
+        boolean expected = true;
+
+        boolean result = managingDaysWeek.returnTheDayIncludeInDaysList(dayForCheck);
+
+        assertThat(result, is(equalTo(expected)));
+    }
+
 }

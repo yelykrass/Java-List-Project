@@ -98,4 +98,13 @@ public class ManagingDaysWeekTest {
         assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
     }
 
+    @Test
+    void testClearDaysWeekList() {
+        List<String> expected = new ArrayList<>();
+
+        managingDaysWeek.clearDaysWeekList();
+
+        assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
+    }
+
 }

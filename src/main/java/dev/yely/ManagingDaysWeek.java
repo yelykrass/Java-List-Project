@@ -38,6 +38,10 @@ public class ManagingDaysWeek {
     public void returnSortDaysWeekList() {
         daysWeekList.sort(Comparator.naturalOrder());
     }
+
+    public void clearDaysWeekList() {
+        daysWeekList.clear();
+    }
 }
 
 /*
@@ -52,7 +56,7 @@ public class ManagingDaysWeek {
  * Метод, який повертає запитуваний день тижня returnTheDayByDaysWeekListByIndex
  * Метод, який повертає, чи існує запитуваний день у списку
  * returnTheDayIncludeInDaysList
- * Метод для сортування списку днів за алфавітом
+ * Метод для сортування списку днів за алфавітом returnSortDaysWeekList
  * Метод для очищення списку
  * Вимоги:
  * Необхідно виконати модульне тестування кожного методу

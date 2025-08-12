@@ -21,6 +21,10 @@ public class ManagingDaysWeek {
     public Integer returnDaysWeekLength() {
         return daysWeekList.size();
     }
+
+    public void removeOneDayFromDaysWeekList(String day) {
+        daysWeekList.remove(day);
+    }
 }
 /*
  * Створіть клас, який буде відповідати за управління днями тижня.

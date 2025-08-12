@@ -54,4 +54,15 @@ public class ManagingDaysWeekTest {
         assertThat(result, is(equalTo(expected)));
     }
 
+    @Test
+    void testRemoveOneDayFromDaysWeekList() {
+        List<String> expected = new ArrayList<>(
+                Arrays.asList("Monday", "Tuesday", "Wednesday",
+                        "Thursday", "Saturday", "Sunday"));
+
+        managingDaysWeek.removeOneDayFromDaysWeekList("Friday");
+
+        assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
+    }
+
 }

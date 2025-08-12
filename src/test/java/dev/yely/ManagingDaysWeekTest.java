@@ -65,4 +65,14 @@ public class ManagingDaysWeekTest {
         assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
     }
 
+    @Test
+    void testReturnTheDayByDaysWeekListByIndex() {
+        int index = 0;
+
+        String expected = "Monday";
+
+        String result = managingDaysWeek.returnTheDayByDaysWeekListByIndex(index);
+
+        assertThat(result, is(equalTo(expected)));
+    }
 }

@@ -46,4 +46,12 @@ public class ManagingDaysWeekTest {
 
     }
 
+    @Test
+    void testReturnDaysWeekLength() {
+        int expected = 7;
+        int result = managingDaysWeek.returnDaysWeekLength();
+
+        assertThat(result, is(equalTo(expected)));
+    }
+
 }

@@ -17,6 +17,10 @@ public class ManagingDaysWeek {
     public List<String> returnDaysWeekList() {
         return daysWeekList;
     }
+
+    public Integer returnDaysWeekLength() {
+        return daysWeekList.size();
+    }
 }
 /*
  * Створіть клас, який буде відповідати за управління днями тижня.

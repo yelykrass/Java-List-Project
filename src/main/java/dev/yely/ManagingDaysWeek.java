@@ -13,6 +13,10 @@ public class ManagingDaysWeek {
                 "Monday", "Tuesday", "Wednesday",
                 "Thursday", "Friday", "Saturday", "Sunday"));
     }
+
+    public List<String> returnDaysWeekList() {
+        return daysWeekList;
+    }
 }
 /*
  * Створіть клас, який буде відповідати за управління днями тижня.

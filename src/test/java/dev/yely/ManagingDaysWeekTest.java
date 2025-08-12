@@ -22,7 +22,7 @@ public class ManagingDaysWeekTest {
     }
 
     @Test
-    void testgenerateList() {
+    void testGenerateList() {
         List<String> expected = new ArrayList<>(
                 Arrays.asList(
                         "Monday", "Tuesday", "Wednesday",
@@ -30,6 +30,19 @@ public class ManagingDaysWeekTest {
 
         managingDaysWeek.generateList();
         assertThat(managingDaysWeek.daysWeekList, is(equalTo(expected)));
+
+    }
+
+    @Test
+    void testReturnDaysWeekList() {
+        List<String> expected = new ArrayList<>(
+                Arrays.asList(
+                        "Monday", "Tuesday", "Wednesday",
+                        "Thursday", "Friday", "Saturday", "Sunday"));
+
+        List<String> result = managingDaysWeek.returnDaysWeekList();
+
+        assertThat(result, is(equalTo(expected)));
 
     }
 
